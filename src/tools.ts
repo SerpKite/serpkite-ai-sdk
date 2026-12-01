@@ -233,9 +233,9 @@ const DESCRIPTIONS = {
   research_result:
     "Get the status, progress or report of a research task started with the research tool. While status is queued or running, call it again later. Free.",
   chatgpt:
-    "Ask ChatGPT (chatgpt.com, as a logged-out user, searching the web) and get its answer with the sources it cited and the products and places it showed: what ChatGPT tells people. track lists brands or domains to check the answer for. 4 credits; takes 10-90 s; free if it fails. If it fails with upstream_timeout saying the answer is being finished in the background, call again with the same input within 10 minutes.",
+    "Ask ChatGPT (chatgpt.com, as a logged-out user, searching the web) and get its answer with the sources it cited and the products and places it showed: what ChatGPT tells people. track lists brands or domains to check the answer for. 4 credits; takes 10-120 s; free if it fails. If it fails with upstream_timeout saying the answer is being finished in the background, call again with the same input within 10 minutes.",
   gemini:
-    "Ask Google Gemini (gemini.google.com, as a logged-out user) and get its answer with the sources it grounded on: what Gemini tells people. track lists brands or domains to check the answer for. 3 credits; takes 10-90 s; free if it fails. If it fails with upstream_timeout saying the answer is being finished in the background, call again with the same input within 10 minutes.",
+    "Ask Google Gemini (gemini.google.com, as a logged-out user) and get its answer with the sources it grounded on: what Gemini tells people. track lists brands or domains to check the answer for. 3 credits; takes 10-120 s; free if it fails. If it fails with upstream_timeout saying the answer is being finished in the background, call again with the same input within 10 minutes.",
   copilot:
     "Ask Microsoft Copilot Search on Bing and get its answer with cited sources and products. track lists brands or domains to check the answer for. 3 credits; takes 15-40 s; free if it fails.",
   ai_mode:
@@ -562,7 +562,7 @@ export const TOOL_NAMES = Object.keys(build) as SerpKiteToolName[];
 
 /**
  * The AI assistant tools (ChatGPT, Gemini, Copilot, AI Mode, Brave AI). `serpkiteTools` adds
- * them only when `only` names them: each answer costs 2-4 credits and takes 10-90 s.
+ * them only when `only` names them: each answer costs 2-4 credits and takes 10-120 s.
  */
 export const ASSISTANT_TOOL_NAMES = [
   "chatgpt",

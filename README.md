@@ -96,7 +96,7 @@ runtime (`export const runtime = "edge"`).
 | `brave_ai` | `/v1/brave_ai` | Brave Search's AI answer with cited sources, the searches it ran and products |
 
 `serpkiteTools()` returns every tool except the five AI assistants: an answer costs 2-4 credits and
-takes 10-90 s, so add them by name (`only: ["search", "chatgpt", "gemini"]`) or use their factories.
+takes 10-120 s, so add them by name (`only: ["search", "chatgpt", "gemini"]`) or use their factories.
 
 Each tool also has its own factory (`serpkiteSearch()`, `serpkiteWebpage()`, `serpkiteChatGPT()`,
 `serpkiteGemini()`, `serpkiteCopilot()`, `serpkiteAIMode()`, `serpkiteBraveAI()`, …) so you can name it
@@ -155,7 +155,7 @@ The assistant tools return the answer as Markdown by default, with `[n](link)` c
 sources, products and places it showed, and how each `track` term was mentioned. With `format: "json"` they return the typed
 `AssistantResponse` (`text`, `markdown`, `sources`, `search_queries`, `products`, `places`, and
 `mentions` for each `track` term: named in the text, cited, listed as a source or product).
-Answers take 10-90 s, so raise the route's `maxDuration`; failed and empty answers are free.
+Answers take 10-120 s, so raise the route's `maxDuration`; failed and empty answers are free.
 `web_search` is ChatGPT only, and `language` is offered to every assistant but ChatGPT.
 
 ## License
